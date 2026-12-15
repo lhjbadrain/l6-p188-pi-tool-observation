@@ -1,0 +1,26 @@
+{
+  "provenance": "根据实验前后的过程记录整理为技术摘要，不包含对话摘录。",
+  "initialMissing": {
+    "executeCalls": 2,
+    "revisionAfterCodeNavigation": 0,
+    "actual": 0
+  },
+  "emptyString": {
+    "predictedExecuteCalls": 0,
+    "actual": 1,
+    "correction": "工具名匹配与参数字段校验是两层判断。"
+  },
+  "throwAfterEffect": {
+    "initialExecuteCalls": 1,
+    "initialSideEffects": 2,
+    "initialOldObservations": 2,
+    "initialNewObservations": 2,
+    "initialIsError": null,
+    "afterLookupIsError": true,
+    "actualExecuteCalls": 1,
+    "actualSideEffects": 1,
+    "actualOldObservations": 1,
+    "actualNewObservations": 1,
+    "conclusion": "先追加再抛错；catch转换错误，没有回滚追加。"
+  }
+}

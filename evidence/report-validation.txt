@@ -1,0 +1,9 @@
+page 1: 842 extracted characters
+page 2: 1084 extracted characters
+page 3: 889 extracted characters
+page 4: 839 extracted characters
+page 5: 893 extracted characters
+page 6: 1133 extracted characters
+page 7: 858 extracted characters
+page 8: 756 extracted characters
+pages=8

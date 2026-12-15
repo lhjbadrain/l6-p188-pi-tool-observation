@@ -1,0 +1,22 @@
+diff --git a/tests/observer.ts b/tests/observer.ts
+index 59f2193..4b065af 100644
+--- a/tests/observer.ts
++++ b/tests/observer.ts
+@@ -5,11 +5,13 @@ export function createObserver() {
+ 	const records = new Map<string, { toolCallId: string; isError: boolean }>();
+ 	return {
+ 		records,
+-		afterToolCall(context: Pick<AfterToolCallContext, "toolCall" | "isError">) {
+-			records.set(context.toolCall.id, { toolCallId: context.toolCall.id, isError: context.isError });
++		afterToolCall(_context: Pick<AfterToolCallContext, "toolCall" | "isError">) {
++			// The hook remains available for diagnostics; final outcomes are recorded below.
+ 		},
+-		onEvent(_event: AgentEvent) {
+-			// Before the fix, only the after-execution hook records an outcome.
++		onEvent(event: AgentEvent) {
++			if (event.type === "tool_execution_end") {
++				records.set(event.toolCallId, { toolCallId: event.toolCallId, isError: event.isError });
++			}
+ 		},
+ 	};
+ }

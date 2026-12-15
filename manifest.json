@@ -1,0 +1,67 @@
+{
+  "assignment": "L6 第12节 智能体系统的代码研读与改造",
+  "author": {
+    "name": "李侯君",
+    "studentId": "2601210357"
+  },
+  "date": "2026-12-15",
+  "source": {
+    "repository": "https://github.com/earendil-works/pi.git",
+    "tag": "v1.6.0",
+    "commit": "faac585884ae2c013a6b1400f3e9e77f10b34bac",
+    "lockfileVersion": 3,
+    "lockfileSha256": "C4D229AB0A1A17106C4D570F18E8406762CF0C706C21C4D07D91167D16EF535A",
+    "workingTreeClean": true
+  },
+  "environment": {
+    "defaultNpm": "8.19.2",
+    "childNode": "24.22.3",
+    "actualNode": "24.22.3",
+    "install": "npm ci --ignore-scripts --no-audit --no-fund",
+    "defaultNode": "18.12.1",
+    "installExitCode": 0,
+    "knownWarning": "旁支 @earendil-works/p3 要求 Node >=26.3.1；本次仅验证 agent-core 定向用例",
+    "actualNpm": "10.9.4"
+  },
+  "model": "Fixed assistant response stream; no external model API",
+  "scope": "Real Pi loop, validation, scheduling, events and model feedback; local in-memory echo",
+  "notTested": [
+    "JSONL reopen",
+    "full CLI",
+    "real parallel mixed batch",
+    "clean-machine first installation"
+  ],
+  "assessment": {
+    "engineering": 67,
+    "personalPredictionNavigation": 4,
+    "personalReplayExplanation": 7,
+    "total": 78,
+    "basis": "report/assessment.md",
+    "status": "评阅估分和第一人称自评稿，非教师成绩"
+  },
+  "experiments": {
+    "localRegression": 5,
+    "personalVariant": 1,
+    "officialLoopTests": 40,
+    "replayRecord": "evidence/replay-all.json",
+    "predictions": "fixtures/predictions.json"
+  },
+  "comparison": {
+    "pi": "实测",
+    "openclaw": "固定源码静态",
+    "deepseek": "固定源码静态",
+    "claude": "历史分析与当前官方文档",
+    "sources": "evidence/sources/"
+  },
+  "publication": {
+    "repository": "https://github.com/lhjbadrain/l6-p188-pi-tool-observation",
+    "visibility": "public",
+    "dialogueIncluded": false
+  },
+  "deliverables": {
+    "report": "output/pdf/2601210357_李侯君_L6报告_提交版.pdf",
+    "editableReport": "report/report.md",
+    "codePackage": "output/2601210357_李侯君_L6代码包_提交版.zip",
+    "entry": "replay.ps1"
+  }
+}

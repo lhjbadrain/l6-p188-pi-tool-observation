@@ -1,0 +1,44 @@
+
+ RUN  v4.1.12 <STUDY_ROOT>
+
+ ↓ tests/observation.test.ts > pair: normal and missing arguments traverse the real loop
+ × tests/observation.test.ts > observer requirement: record a rejected call as a completed observation 12ms
+   → expected [] to deeply equal [ { toolCallId: 'tool-1', …(1) } ]
+ ↓ tests/observation.test.ts > regression: observing end events preserves execution and feedback
+ ↓ tests/observation.test.ts > adjacent: an empty string is present and satisfies the string schema
+ ↓ tests/observation.test.ts > observer: records by ID and ignores start events
+ ↓ tests/observation.test.ts > variant: a tool error retains its earlier side effect and one final observation
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/observation.test.ts > observer requirement: record a rejected call as a completed observation
+AssertionError: expected [] to deeply equal [ { toolCallId: 'tool-1', …(1) } ]
+
+- Expected
++ Received
+
+- [
+-   {
+-     "isError": true,
+-     "toolCallId": "tool-1",
+-   },
+- ]
++ []
+
+ ❯ tests/observation.test.ts:38:30
+
+     36|   `observer-${process.env.L6_OBSERVER === "before" ? "before" : "after…
+     37|  );
+     38|  expect(result.observations).toEqual([{ toolCallId: "tool-1", isError:…
+       |                              ^
+     39| });
+     40|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 5 skipped (6)
+   Start at  16:34:28
+   Duration  982ms (transform 568ms, setup 0ms, import 722ms, tests 13ms, environment 0ms)
+
+exit=1

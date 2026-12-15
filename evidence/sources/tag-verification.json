@@ -1,0 +1,18 @@
+[
+  {
+    "repo": "openclaw/openclaw",
+    "tag": "v2026.11.7",
+    "expected": "e31bbf056de321127988ec5c1a36ff1b59297de0",
+    "actual": "e31bbf056de321127988ec5c1a36ff1b59297de0",
+    "matches": true,
+    "url": "https://api.github.com/repos/openclaw/openclaw/git/ref/tags/v2026.11.7"
+  },
+  {
+    "repo": "deepseek-ai/deepseek-harness",
+    "tag": "dsh-v0.2.3-alpha.2",
+    "expected": "4b399c39a6d1479cd84ca591b4d7c88e24d38a96",
+    "actual": "4b399c39a6d1479cd84ca591b4d7c88e24d38a96",
+    "matches": true,
+    "url": "https://api.github.com/repos/deepseek-ai/deepseek-harness/git/ref/tags/dsh-v0.2.3-alpha.2"
+  }
+]

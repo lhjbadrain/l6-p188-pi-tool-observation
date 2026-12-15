@@ -1,0 +1,51 @@
+[
+  {
+    "script": "baseline.ps1",
+    "mode": null,
+    "expectedExit": 0,
+    "actualExit": 0,
+    "matched": true
+  },
+  {
+    "script": "experiment.ps1",
+    "mode": "pair",
+    "expectedExit": 0,
+    "actualExit": 0,
+    "matched": true
+  },
+  {
+    "script": "experiment.ps1",
+    "mode": "observer-red",
+    "expectedExit": 1,
+    "actualExit": 1,
+    "matched": true
+  },
+  {
+    "script": "experiment.ps1",
+    "mode": "regression",
+    "expectedExit": 0,
+    "actualExit": 0,
+    "matched": true
+  },
+  {
+    "script": "experiment.ps1",
+    "mode": "personal-variant",
+    "expectedExit": 0,
+    "actualExit": 0,
+    "matched": true
+  },
+  {
+    "script": "official-regression.ps1",
+    "mode": null,
+    "expectedExit": 0,
+    "actualExit": 0,
+    "matched": true
+  },
+  {
+    "script": "check.ps1",
+    "mode": null,
+    "expectedExit": 0,
+    "actualExit": 0,
+    "matched": true
+  }
+]

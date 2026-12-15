@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "archiveRoot": "L6-P188-GitHub",
+  "dialogueIncluded": false,
+  "included": [
+    ".gitignore",
+    ".gitattributes",
+    "README.md",
+    "SOURCES.md",
+    "manifest.json",
+    "package.json",
+    "biome.json",
+    "replay.ps1",
+    "run-personal.cmd",
+    "tests",
+    "scripts",
+    "fixtures",
+    "trace",
+    "patch",
+    "report",
+    "evidence",
+    "output/pdf/2601210357_李侯君_L6报告_提交版.pdf"
+  ],
+  "excluded": [
+    ".git",
+    "vendor",
+    ".runtime",
+    "node_modules",
+    "tmp",
+    "private dialogue records",
+    "course slide extracts",
+    "old reports and packages"
+  ],
+  "redactions": [
+    "workspace absolute prefix -> <STUDY_ROOT> in runtime logs",
+    "terminal ANSI color sequences removed"
+  ],
+  "qualityNote": "personal-local.log retains the original console encoding corruption; numeric test summary is readable.",
+  "limits": "Dependency installation needs network; no clean-machine installation claim."
+}

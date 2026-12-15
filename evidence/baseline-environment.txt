@@ -1,0 +1,4 @@
+node=v24.22.3
+npm=10.9.4
+child-node=v24.22.3
+commit=faac585884ae2c013a6b1400f3e9e77f10b34bac

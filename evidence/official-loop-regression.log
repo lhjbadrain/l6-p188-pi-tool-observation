@@ -1,0 +1,11 @@
+
+ RUN  v4.1.12 <STUDY_ROOT>/vendor/pi/packages/agent
+
+········································
+
+ Test Files  1 passed (1)
+      Tests  40 passed (40)
+   Start at  16:34:34
+   Duration  1.40s (transform 614ms, setup 0ms, import 779ms, tests 387ms, environment 0ms)
+
+exit=0

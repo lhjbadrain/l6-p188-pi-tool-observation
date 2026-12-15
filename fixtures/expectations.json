@@ -1,0 +1,30 @@
+{
+  "scope": "One directly model-issued echo call per loop; ID tool-1; fixed second model response stop",
+  "normal": {
+    "executeCalls": 1,
+    "sideEffectRows": 1,
+    "isError": false,
+    "beforeRecords": 1,
+    "afterRecords": 1
+  },
+  "missing-value": {
+    "executeCalls": 0,
+    "sideEffectRows": 0,
+    "isError": true,
+    "beforeRecords": 0,
+    "afterRecords": 1
+  },
+  "empty-value": {
+    "executeCalls": 1,
+    "sideEffectRows": 1,
+    "isError": false,
+    "afterRecords": 1
+  },
+  "throw-after-effect": {
+    "executeCalls": 1,
+    "sideEffectRows": 1,
+    "isError": true,
+    "beforeRecords": 1,
+    "afterRecords": 1
+  }
+}

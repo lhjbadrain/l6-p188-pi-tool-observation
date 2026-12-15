@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "excluded directories absent",
+    "private dialogue files absent",
+    "known dialogue envelope and peer identifiers absent",
+    "credential patterns absent",
+    "home document path absent"
+  ],
+  "findings": [],
+  "method": "allowlisted file selection plus pattern scan; technical learning summaries retained"
+}

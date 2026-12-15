@@ -1,0 +1,15 @@
+
+> @earendil-works/pi-agent-core@1.6.0 test
+> vitest --run test/agent-loop.test.ts -t should prepare tool arguments for validation
+
+
+ RUN  v4.1.12 <STUDY_ROOT>/vendor/pi/packages/agent
+
+---------·------------------------------
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 39 skipped (40)
+   Start at  16:34:23
+   Duration  1.12s (transform 667ms, setup 0ms, import 843ms, tests 6ms, environment 0ms)
+
+exit=0

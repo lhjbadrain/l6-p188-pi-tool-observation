@@ -1,0 +1,8 @@
+{
+  "extends": "../vendor/pi/tsconfig.json",
+  "compilerOptions": {
+    "typeRoots": ["../vendor/pi/node_modules/@types"]
+  },
+  "include": ["./*.ts"],
+  "exclude": []
+}

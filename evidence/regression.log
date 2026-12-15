@@ -1,0 +1,16 @@
+
+ RUN  v4.1.12 <STUDY_ROOT>
+
+ ✓ tests/observation.test.ts > pair: normal and missing arguments traverse the real loop 11ms
+ ✓ tests/observation.test.ts > observer requirement: record a rejected call as a completed observation 1ms
+ ✓ tests/observation.test.ts > regression: observing end events preserves execution and feedback 8ms
+ ✓ tests/observation.test.ts > adjacent: an empty string is present and satisfies the string schema 2ms
+ ✓ tests/observation.test.ts > observer: records by ID and ignores start events 0ms
+ ↓ tests/observation.test.ts > variant: a tool error retains its earlier side effect and one final observation
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 1 skipped (6)
+   Start at  16:34:30
+   Duration  987ms (transform 574ms, setup 0ms, import 729ms, tests 24ms, environment 0ms)
+
+exit=0

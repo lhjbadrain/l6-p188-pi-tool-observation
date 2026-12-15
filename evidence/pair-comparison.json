@@ -1,0 +1,11 @@
+{
+  "firstDifferentFullEventOneBased": 7,
+  "lastIdenticalPrefixEventOneBased": 6,
+  "normalEventCount": 18,
+  "faultEventCount": 18,
+  "sameEventTypeSequence": true,
+  "normalExecute": 1,
+  "faultExecute": 0,
+  "normalHookCount": 1,
+  "faultHookCount": 0
+}
